@@ -1,0 +1,19 @@
+{
+  "name": "ai-co",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace @ai-co/api",
+    "dev:web": "npm run dev --workspace @ai-co/web",
+    "check:api": "npm run check --workspace @ai-co/api",
+    "check:web": "npm run check --workspace @ai-co/web",
+    "check:types": "npm run check --workspace @ai-co/shared-types",
+    "check:db": "npm run check --workspace @ai-co/db",
+    "db:migrate": "node scripts/db/migrate.mjs",
+    "db:seed": "node scripts/db/seed.mjs"
+  }
+}
